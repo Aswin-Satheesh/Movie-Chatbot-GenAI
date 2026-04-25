@@ -1,0 +1,587 @@
+[
+  {
+    "id": 1,
+    "title": "The Matrix",
+    "genres": ["action", "sci-fi", "dark"],
+    "moods": ["excited", "bored"],
+    "contexts": ["alone", "night", "weekend"],
+    "reason": "It combines mind-bending philosophy with groundbreaking action sequences.",
+    "highlight": "The iconic rooftop bullet-dodging scene remains a cinematic masterpiece."
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "genres": ["action", "sci-fi", "thriller"],
+    "moods": ["excited"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A visually stunning heist movie set within the architecture of the mind.",
+    "highlight": "The rotating hallway fight scene is completely mind-blowing."
+  },
+  {
+    "id": 3,
+    "title": "Superbad",
+    "genres": ["comedy", "feel-good"],
+    "moods": ["happy", "bored", "sad"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "It's a hilarious, relatable coming-of-age story perfect for laughing out loud.",
+    "highlight": "McLovin trying to buy alcohol with his fake ID."
+  },
+  {
+    "id": 4,
+    "title": "The Conjuring",
+    "genres": ["horror", "dark"],
+    "moods": ["excited", "bored"],
+    "contexts": ["with friends", "night"],
+    "reason": "It delivers excellent jump scares and a deeply unsettling atmosphere.",
+    "highlight": "The hide-and-clap game in the dark house is terrifying."
+  },
+  {
+    "id": 5,
+    "title": "Parasite",
+    "genres": ["thriller", "dark", "comedy"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night", "weekend"],
+    "reason": "A brilliant social commentary disguised as a gripping thriller.",
+    "highlight": "The moment the former housekeeper returns in the rain changes everything."
+  },
+  {
+    "id": 6,
+    "title": "La La Land",
+    "genres": ["romance", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A beautiful homage to classic Hollywood musicals with a bittersweet love story.",
+    "highlight": "The opening dance number on a congested LA highway."
+  },
+  {
+    "id": 7,
+    "title": "Mad Max: Fury Road",
+    "genres": ["action", "sci-fi"],
+    "moods": ["excited", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "It is essentially a two-hour, high-octane car chase with stunning practical effects.",
+    "highlight": "The sandstorm sequence with the flaming guitar player."
+  },
+  {
+    "id": 8,
+    "title": "Get Out",
+    "genres": ["horror", "thriller", "dark"],
+    "moods": ["excited"],
+    "contexts": ["with friends", "night"],
+    "reason": "It's a smart, satirical horror film that builds tension perfectly.",
+    "highlight": "The 'Sunken Place' hypnosis scene is unforgettable."
+  },
+  {
+    "id": 9,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "genres": ["action", "comedy", "feel-good", "sci-fi"],
+    "moods": ["happy", "excited", "sad"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "Incredible animation style and a heartwarming story about finding yourself.",
+    "highlight": "Miles taking the leap of faith off the building."
+  },
+  {
+    "id": 10,
+    "title": "A Quiet Place",
+    "genres": ["horror", "thriller", "sci-fi"],
+    "moods": ["excited", "bored"],
+    "contexts": ["alone", "night"],
+    "reason": "The use of silence as a tool for tension makes it incredibly suspenseful.",
+    "highlight": "The bathtub scene while monsters are roaming the house."
+  },
+  {
+    "id": 11,
+    "title": "Crazy Stupid Love",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "It features a stellar cast and charming intertwining storylines.",
+    "highlight": "The 'Dirty Dancing' lift scene between Ryan Gosling and Emma Stone."
+  },
+  {
+    "id": 12,
+    "title": "John Wick",
+    "genres": ["action", "thriller"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night", "weekend"],
+    "reason": "Incredible, smoothly choreographed gun-fu action sequences.",
+    "highlight": "The nightclub fight sequence with the pulsing neon lights."
+  },
+  {
+    "id": 13,
+    "title": "The Hangover",
+    "genres": ["comedy"],
+    "moods": ["happy", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "An outrageous and unpredictable mystery wrapped in a comedy.",
+    "highlight": "Finding a tiger in the bathroom after waking up."
+  },
+  {
+    "id": 14,
+    "title": "Hereditary",
+    "genres": ["horror", "dark"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A deeply disturbing exploration of grief wrapped in supernatural horror.",
+    "highlight": "The car scene with the telephone pole is shocking and visceral."
+  },
+  {
+    "id": 15,
+    "title": "Pride & Prejudice",
+    "genres": ["romance", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A sweeping, romantic adaptation with beautiful cinematography.",
+    "highlight": "Mr. Darcy's proposal in the rain."
+  },
+  {
+    "id": 16,
+    "title": "Interstellar",
+    "genres": ["sci-fi", "thriller"],
+    "moods": ["excited", "sad"],
+    "contexts": ["alone", "night", "weekend"],
+    "reason": "An emotionally resonant, visually spectacular journey through space and time.",
+    "highlight": "The docking scene while spinning out of control is intensely thrilling."
+  },
+  {
+    "id": 17,
+    "title": "Deadpool",
+    "genres": ["action", "comedy"],
+    "moods": ["happy", "excited", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "A fresh, R-rated take on superheroes that never takes itself too seriously.",
+    "highlight": "The opening highway fight sequence where he breaks the fourth wall."
+  },
+  {
+    "id": 18,
+    "title": "The Grand Budapest Hotel",
+    "genres": ["comedy", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "It's visually quirky, charming, and tells a highly engaging story.",
+    "highlight": "The prison escape sequence using carefully concealed pastries."
+  },
+  {
+    "id": 19,
+    "title": "Prisoners",
+    "genres": ["thriller", "dark"],
+    "moods": ["sad", "excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A grim, morally complex thriller that keeps you on edge.",
+    "highlight": "The desperate search and the hidden maze discovery."
+  },
+  {
+    "id": 20,
+    "title": "Amélie",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy", "sad", "bored"],
+    "contexts": ["alone", "weekend"],
+    "reason": "It's a whimsical and highly stylized feel-good movie about bringing joy to others.",
+    "highlight": "Amélie breaking the crust of a crème brûlée."
+  },
+  {
+    "id": 21,
+    "title": "Se7en",
+    "genres": ["thriller", "dark", "horror"],
+    "moods": ["excited", "sad"],
+    "contexts": ["alone", "night"],
+    "reason": "A gritty, unforgettable detective story tracking a terrifying serial killer.",
+    "highlight": "The devastating \"What's in the box?\" finale."
+  },
+  {
+    "id": 22,
+    "title": "Step Brothers",
+    "genres": ["comedy", "feel-good"],
+    "moods": ["happy", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "Endlessly quotable and absurdly funny from start to finish.",
+    "highlight": "The \"Did we just become best friends?\" garage karate scene."
+  },
+  {
+    "id": 23,
+    "title": "Arrival",
+    "genres": ["sci-fi", "thriller"],
+    "moods": ["excited", "sad"],
+    "contexts": ["alone", "night"],
+    "reason": "A smart, emotional sci-fi film focused on communication rather than lasers.",
+    "highlight": "The revelation of how the alien language changes the perception of time."
+  },
+  {
+    "id": 24,
+    "title": "The Notebook",
+    "genres": ["romance", "sad"],
+    "moods": ["sad", "happy"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "The ultimate sweeping romance that will guarantee a good cry.",
+    "highlight": "The passionate kiss in the pouring rain."
+  },
+  {
+    "id": 25,
+    "title": "IT",
+    "genres": ["horror", "dark"],
+    "moods": ["excited"],
+    "contexts": ["with friends", "night"],
+    "reason": "A great blend of coming-of-age nostalgia and terrifying clown horror.",
+    "highlight": "The opening scene with Georgie and the paper boat."
+  },
+  {
+    "id": 26,
+    "title": "Avengers: Endgame",
+    "genres": ["action", "sci-fi"],
+    "moods": ["excited", "sad", "happy"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "The epic, emotional culmination of a decade of interconnected storytelling.",
+    "highlight": "The \"Avengers Assemble\" moment in the final battle."
+  },
+  {
+    "id": 27,
+    "title": "Knives Out",
+    "genres": ["comedy", "thriller"],
+    "moods": ["excited", "bored"],
+    "contexts": ["with friends", "weekend", "night"],
+    "reason": "A clever, funny, and incredibly well-written modern whodunit.",
+    "highlight": "The reading of the will and the family's subsequent meltdown."
+  },
+  {
+    "id": 28,
+    "title": "Midsommar",
+    "genres": ["horror", "dark"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A deeply unsettling daytime horror film exploring toxic relationships.",
+    "highlight": "The shocking cliffside ritual known as Ättestupa."
+  },
+  {
+    "id": 29,
+    "title": "Blade Runner 2049",
+    "genres": ["sci-fi", "thriller", "dark"],
+    "moods": ["bored", "sad"],
+    "contexts": ["alone", "night"],
+    "reason": "A visually breathtaking and philosophically rich cyberpunk epic.",
+    "highlight": "The holographic Elvis performance during the casino fight."
+  },
+  {
+    "id": 30,
+    "title": "10 Things I Hate About You",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "A charming, witty modern adaptation of Shakespeare with a great soundtrack.",
+    "highlight": "Heath Ledger singing 'Can't Take My Eyes Off You' on the bleachers."
+  },
+  {
+    "id": 31,
+    "title": "Die Hard",
+    "genres": ["action", "thriller"],
+    "moods": ["excited", "happy"],
+    "contexts": ["alone", "with friends", "weekend", "night"],
+    "reason": "The definitive action movie set in a confined space.",
+    "highlight": "John McClane jumping off the roof with a fire hose tied around him."
+  },
+  {
+    "id": 32,
+    "title": "The Truman Show",
+    "genres": ["comedy", "sci-fi", "feel-good"],
+    "moods": ["happy", "sad", "bored"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A profound, funny, and moving film ahead of its time about reality TV.",
+    "highlight": "Truman reaching the edge of the dome."
+  },
+  {
+    "id": 33,
+    "title": "Halloween",
+    "genres": ["horror", "thriller"],
+    "moods": ["excited"],
+    "contexts": ["with friends", "night"],
+    "reason": "The quintessential slasher movie with a legendary, suspenseful score.",
+    "highlight": "Michael Myers slowly sitting up behind Laurie."
+  },
+  {
+    "id": 34,
+    "title": "Titanic",
+    "genres": ["romance", "action", "sad"],
+    "moods": ["sad", "happy"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A timeless epic blending a passionate love story with breathtaking disaster sequences.",
+    "highlight": "The \"I'm the king of the world!\" moment at the bow of the ship."
+  },
+  {
+    "id": 35,
+    "title": "Joker",
+    "genres": ["thriller", "dark"],
+    "moods": ["sad", "excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A gritty, intense character study of a man's descent into madness.",
+    "highlight": "The infamous, tense talk show interview scene."
+  },
+  {
+    "id": 36,
+    "title": "Shaun of the Dead",
+    "genres": ["comedy", "horror", "action"],
+    "moods": ["happy", "excited"],
+    "contexts": ["with friends", "weekend", "night"],
+    "reason": "The perfect blend of zombie survival tropes and British comedy.",
+    "highlight": "Beating zombies to the beat of Queen's 'Don't Stop Me Now'."
+  },
+  {
+    "id": 37,
+    "title": "The Dark Knight",
+    "genres": ["action", "thriller", "dark"],
+    "moods": ["excited"],
+    "contexts": ["alone", "with friends", "night", "weekend"],
+    "reason": "A gripping crime thriller that elevated the superhero genre.",
+    "highlight": "The intense interrogation room scene between Batman and the Joker."
+  },
+  {
+    "id": 38,
+    "title": "Forrest Gump",
+    "genres": ["comedy", "romance", "feel-good", "sad"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A heartwarming, epic journey through modern American history.",
+    "highlight": "Forrest running across the country."
+  },
+  {
+    "id": 39,
+    "title": "The Shining",
+    "genres": ["horror", "dark", "thriller"],
+    "moods": ["excited", "bored"],
+    "contexts": ["alone", "night"],
+    "reason": "A masterclass in psychological horror and atmospheric tension.",
+    "highlight": "The eerie twin girls in the hallway."
+  },
+  {
+    "id": 40,
+    "title": "About Time",
+    "genres": ["romance", "sci-fi", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A touching, funny look at love, family, and making the most of every day.",
+    "highlight": "The chaotic, stormy wedding day sequence."
+  },
+  {
+    "id": 41,
+    "title": "Gladiator",
+    "genres": ["action", "sad"],
+    "moods": ["excited", "sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "An epic tale of revenge with incredible arena combat scenes.",
+    "highlight": "Maximus revealing his true identity to Commodus in the Colosseum."
+  },
+  {
+    "id": 42,
+    "title": "Zombieland",
+    "genres": ["comedy", "action", "horror"],
+    "moods": ["happy", "bored", "excited"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "A hilarious, fast-paced road trip movie set in the zombie apocalypse.",
+    "highlight": "The surprise cameo by Bill Murray in his mansion."
+  },
+  {
+    "id": 43,
+    "title": "Shutter Island",
+    "genres": ["thriller", "dark"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A twisty, atmospheric psychological mystery that keeps you guessing.",
+    "highlight": "The final revelation in the lighthouse."
+  },
+  {
+    "id": 44,
+    "title": "The Princess Bride",
+    "genres": ["romance", "comedy", "action", "feel-good"],
+    "moods": ["happy", "sad", "bored"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A charming, infinitely quotable fairy tale adventure.",
+    "highlight": "Inigo Montoya's final confrontation with the six-fingered man."
+  },
+  {
+    "id": 45,
+    "title": "Alien",
+    "genres": ["sci-fi", "horror", "thriller"],
+    "moods": ["excited", "bored"],
+    "contexts": ["alone", "night"],
+    "reason": "A tense, groundbreaking monster movie set in the claustrophobia of space.",
+    "highlight": "The infamous and shocking chestburster scene."
+  },
+  {
+    "id": 46,
+    "title": "Everything Everywhere All at Once",
+    "genres": ["action", "comedy", "sci-fi", "feel-good"],
+    "moods": ["happy", "sad", "excited"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "An incredibly imaginative, chaotic, yet deeply moving family drama.",
+    "highlight": "The rock universe conversation about simply existing."
+  },
+  {
+    "id": 47,
+    "title": "Sicario",
+    "genres": ["action", "thriller", "dark"],
+    "moods": ["excited", "bored"],
+    "contexts": ["alone", "night"],
+    "reason": "A relentlessly tense, beautifully shot film about the cartel war.",
+    "highlight": "The incredibly tense border crossing sequence."
+  },
+  {
+    "id": 48,
+    "title": "Good Will Hunting",
+    "genres": ["feel-good", "sad"],
+    "moods": ["sad", "happy", "bored"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A deeply emotional film with incredibly sharp writing and performances.",
+    "highlight": "The 'It's not your fault' scene between Sean and Will."
+  },
+  {
+    "id": 49,
+    "title": "The Ring",
+    "genres": ["horror", "thriller", "dark"],
+    "moods": ["excited"],
+    "contexts": ["with friends", "night"],
+    "reason": "It established a terrifying new era of supernatural horror with relentless dread.",
+    "highlight": "Samara crawling out of the television set."
+  },
+  {
+    "id": 50,
+    "title": "Back to the Future",
+    "genres": ["sci-fi", "comedy", "feel-good"],
+    "moods": ["happy", "excited"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A perfect script blending sci-fi adventure with 1950s nostalgia.",
+    "highlight": "Marty playing 'Johnny B. Goode' at the school dance."
+  },
+  {
+    "id": 51,
+    "title": "Gone Girl",
+    "genres": ["thriller", "dark", "romance"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A masterful, twisty thriller exploring a truly toxic marriage.",
+    "highlight": "The mid-movie 'Cool Girl' monologue changing the entire perspective."
+  },
+  {
+    "id": 52,
+    "title": "Before Sunrise",
+    "genres": ["romance", "feel-good"],
+    "moods": ["happy", "bored"],
+    "contexts": ["alone", "weekend", "night"],
+    "reason": "A dialogue-driven masterpiece about a fleeting but profound romantic connection.",
+    "highlight": "The listening booth scene where they exchange shy, meaningful glances."
+  },
+  {
+    "id": 53,
+    "title": "A Walk to Remember",
+    "genres": ["romance", "sad"],
+    "moods": ["sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "A touching, emotional story about young love and overcoming tragedy.",
+    "highlight": "Landon fulfilling Jamie's bucket list."
+  },
+  {
+    "id": 54,
+    "title": "Notting Hill",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A charming classic about an ordinary bookstore owner meeting a famous star.",
+    "highlight": "The 'I'm also just a girl, standing in front of a boy' scene."
+  },
+  {
+    "id": 55,
+    "title": "Silver Linings Playbook",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy", "sad"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A wonderfully unconventional love story focused on mental health and healing.",
+    "highlight": "The passionate dance competition finale."
+  },
+  {
+    "id": 56,
+    "title": "Her",
+    "genres": ["romance", "sci-fi", "sad"],
+    "moods": ["sad", "bored"],
+    "contexts": ["alone", "night"],
+    "reason": "A beautifully melancholy look at intimacy and connection in a digital age.",
+    "highlight": "The conversation with Samantha while walking through a futuristic LA."
+  },
+  {
+    "id": 57,
+    "title": "The Proposal",
+    "genres": ["romance", "comedy", "feel-good"],
+    "moods": ["happy", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "A hilarious and completely endearing enemies-to-lovers trope.",
+    "highlight": "The wild chant in the woods with Betty White."
+  },
+  {
+    "id": 58,
+    "title": "A Star is Born",
+    "genres": ["romance", "sad"],
+    "moods": ["sad", "excited"],
+    "contexts": ["alone", "weekend"],
+    "reason": "An electrifying musical drama with heartbreaking performances.",
+    "highlight": "The first time they perform 'Shallow' together on stage."
+  },
+  {
+    "id": 59,
+    "title": "Scream",
+    "genres": ["horror", "thriller", "comedy"],
+    "moods": ["excited", "bored"],
+    "contexts": ["with friends", "night"],
+    "reason": "A self-aware slasher film that redefined the horror genre.",
+    "highlight": "The iconic opening phone call sequence with Drew Barrymore."
+  },
+  {
+    "id": 60,
+    "title": "Pulp Fiction",
+    "genres": ["action", "thriller", "dark"],
+    "moods": ["excited", "happy"],
+    "contexts": ["with friends", "weekend", "night"],
+    "reason": "A highly stylized, non-linear masterclass in snappy dialogue and cool action.",
+    "highlight": "The adrenaline shot to the heart scene."
+  },
+  {
+    "id": 61,
+    "title": "Spirited Away",
+    "genres": ["feel-good", "action", "sci-fi"],
+    "moods": ["happy", "sad", "bored"],
+    "contexts": ["alone", "with friends", "weekend"],
+    "reason": "A stunningly animated, magical coming-of-age journey full of wonder.",
+    "highlight": "The train ride sequence over the flooded tracks."
+  },
+  {
+    "id": 62,
+    "title": "Logan",
+    "genres": ["action", "sci-fi", "sad", "dark"],
+    "moods": ["sad", "excited"],
+    "contexts": ["alone", "night"],
+    "reason": "A gritty, emotionally heavy, and grounded send-off to a beloved superhero.",
+    "highlight": "The brutal, furious forest fight sequence."
+  },
+  {
+    "id": 63,
+    "title": "Casablanca",
+    "genres": ["romance", "thriller", "sad"],
+    "moods": ["sad"],
+    "contexts": ["alone", "weekend"],
+    "reason": "The quintessential classic romance set against a backdrop of war.",
+    "highlight": "The final goodbye at the airport."
+  },
+  {
+    "id": 64,
+    "title": "Super Troopers",
+    "genres": ["comedy"],
+    "moods": ["happy", "bored"],
+    "contexts": ["with friends", "weekend"],
+    "reason": "An absurdly quotable and silly cult-classic comedy.",
+    "highlight": "The 'meow' traffic stop game."
+  },
+  {
+    "id": 65,
+    "title": "Sinister",
+    "genres": ["horror", "dark"],
+    "moods": ["excited"],
+    "contexts": ["alone", "night"],
+    "reason": "Features some of the most genuinely terrifying found-footage sequences.",
+    "highlight": "The horrific realization while watching the Super 8 tapes."
+  }
+]
